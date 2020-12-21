@@ -1,0 +1,1 @@
+When installing the blender engine - did not have CUDA OptiX ray tracing support - want this for "realtime" renders.
